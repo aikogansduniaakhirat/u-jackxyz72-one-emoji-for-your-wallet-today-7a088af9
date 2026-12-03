@@ -1,0 +1,9 @@
+{
+  "name": "u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
